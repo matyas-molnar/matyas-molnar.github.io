@@ -34,7 +34,7 @@ I estimate the effect of publicly available information about foreign buyers on 
 </div>
 
 <div class="paper">
-  <p class="paper-title">What Happens in Paris, Does Not Stay in Paris: Trade Fairs and Search and Matching Frictions <em style="font-weight: normal;">(Submitted)</em> <a class="paper-btn" href="/files/paris_exhibition.pdf">PDF</a></p>
+  <p class="paper-title">What Happens in Paris, Does Not Stay in Paris: Trade Fairs and Search and Matching Frictions <em style="font-weight: normal;">(R&amp;R at Journal of International Economics)</em> <a class="paper-btn" href="/files/paris_exhibition.pdf">PDF</a></p>
   <p class="paper-authors">with <a href="https://gaborbekes.com/">Gábor Békés</a> and <a href="https://sites.google.com/site/clsteinwender/">Claudia Steinwender</a></p>
   <p class="paper-links">
     <span class="paper-tag">CEPR Discussion Paper 21574 · CESifo Working Paper No. 12714 · CEP Discussion Paper No. 2192</span>
